@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | THE VOID</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">THE<span>VOID</span></a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="games.html">Games</a></li>
+                <li><a href="register.html" class="active">Register</a></li>
+                <li><a href="leaderboard.html">Leaderboard</a></li>
+            </ul>
+            <div class="burger" id="burger">☰</div>
+        </div>
+    </nav>
+
+    <div class="form-container" data-aos="fade-in">
+        <form id="registrationForm" class="survival-form">
+            <h2>NEW RECRUIT</h2>
+            <div class="input-group">
+                <input type="text" id="username" placeholder="Codename" required>
+            </div>
+            <div class="input-group">
+                <input type="email" id="email" placeholder="Email Address" required>
+            </div>
+            <div class="input-group">
+                <input type="number" id="age" placeholder="Age" required min="13">
+            </div>
+            <div class="input-group">
+                <select id="gameSelect">
+                    <option value="">Select Your Trial</option>
+                    <option value="neon">Neon Labyrinth</option>
+                    <option value="zero">Zero Oxygen</option>
+                    <option value="neon">VOID RUNNER</option>
+                    <option value="zero">CYBER SHADOWS</option>
+                    <option value="neon">FROSTBOUND</option>
+                    <option value="zero">QUANTUM BREAKER</option>
+                </select>
+            </div>
+            <button type="submit" class="btn primary full-width">INITIALIZE</button>
+            <p id="formMsg" class="form-message"></p>
+        </form>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+    <footer class="main-footer">
+    <div class="footer-container">
+        <div class="footer-section">
+            <a href="index.html" class="logo">THE<span>VOID</span></a>
+            <p>The ultimate survival proving ground. Established 2026. No respawns. No mercy.</p>
+        </div>
+        <div class="footer-section">
+            <h4>QUICK LINKS</h4>
+            <ul>
+                <li><a href="games.html">All Trials</a></li>
+                <li><a href="leaderboard.html">Top Survivors</a></li>
+                <li><a href="register.html">Join Protocol</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h4>SYSTEM STATUS</h4>
+            <div class="status-box">
+                <span class="pulse-dot"></span>
+                <p>SERVERS: <span class="status-online">OPERATIONAL</span></p>
+            </div>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-discord"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-twitch"></i></a>
+            </div>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 VOID INDUSTRIES. ALL RIGHTS RESERVED. [ENCRYPTED CONNECTION]</p>
+    </div>
+</footer>
+</body>
+</html>

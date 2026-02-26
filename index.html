@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THE VOID | Survival Challenges</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">THE<span>VOID</span></a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="games.html">Games</a></li>
+                <li><a href="register.html">Register</a></li>
+                <li><a href="leaderboard.html">Leaderboard</a></li>
+            </ul>
+            <div class="nav-controls">
+                <button id="theme-toggle" class="theme-btn"><i class="fas fa-moon"></i></button>
+                <div class="burger" id="burger"><i class="fas fa-bars"></i></div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content" data-aos="fade-up">
+            <h1>SURVIVE THE UNKNOWN</h1>
+            <p>Enter the arena of high-stakes original challenges. Will you dominate or dissolve?</p>
+            <div class="hero-btns">
+                <a href="games.html" class="btn primary">View Games</a>
+                <a href="register.html" class="btn secondary">Join Now</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="system-status-bar">
+        <div class="timer-wrapper">
+            <span class="label">SYSTEM COLLAPSE IN:</span>
+            <span id="countdown">10:00</span>
+        </div>
+    </div>
+
+    <section class="container screening-zone">
+        <h2 class="page-title" data-aos="fade-up">RECRUIT SCREENING</h2>
+        
+        <div id="quiz-container" class="quiz-card" data-aos="zoom-in">
+            <div id="quiz-start-view" class="quiz-step">
+                <i class="fas fa-user-shield hero-icon"></i>
+                <h3>IDENTITY VERIFICATION</h3>
+                <p>Prove your worthiness to enter The Void. Complete the tactical assessment.</p>
+                <button id="start-quiz-btn" class="btn primary">INITIALIZE QUIZ</button>
+            </div>
+
+            <div id="quiz-active-view" class="quiz-step hidden">
+                <div class="quiz-progress-bar"><div id="progress-fill"></div></div>
+                <p id="question-text"></p>
+                <div id="answer-buttons" class="quiz-options"></div>
+            </div>
+
+            <div id="quiz-result" class="quiz-step hidden">
+                <div class="result-icon"><i class="fas fa-check-double"></i></div>
+                <h3>SCREENING COMPLETE</h3>
+                <p id="score-display"></p>
+                <button onclick="resetQuiz()" class="btn primary">RE-AUTHENTICATE</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="preview">
+        <h2 data-aos="fade-right">FEATURED TRIALS</h2>
+        <div class="preview-grid">
+            <div class="mini-card" data-aos="zoom-in" data-aos-delay="100">
+                <i class="fas fa-skull-crossbones"></i>
+                <h3>The Descent</h3>
+            </div>
+            <div class="mini-card" data-aos="zoom-in" data-aos-delay="200">
+                <i class="fas fa-biohazard"></i>
+                <h3>Extraction</h3>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <a href="index.html" class="logo">THE<span>VOID</span></a>
+                <p>The ultimate survival proving ground. Established 2026. No respawns. No mercy.</p>
+            </div>
+            <div class="footer-section">
+                <h4>QUICK LINKS</h4>
+                <ul>
+                    <li><a href="games.html">All Trials</a></li>
+                    <li><a href="leaderboard.html">Top Survivors</a></li>
+                    <li><a href="register.html">Join Protocol</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>SYSTEM STATUS</h4>
+                <div class="status-box">
+                    <span class="pulse-dot"></span>
+                    <p>SERVERS: <span class="status-online">OPERATIONAL</span></p>
+                </div>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-discord"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-twitch"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 VOID INDUSTRIES. ALL RIGHTS RESERVED. [ENCRYPTED CONNECTION]</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

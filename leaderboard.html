@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leaderboard | THE VOID</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">THE<span>VOID</span></a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="games.html">Games</a></li>
+                <li><a href="register.html">Register</a></li>
+                <li><a href="leaderboard.html" class="active">Leaderboard</a></li>
+            </ul>
+            <div class="burger" id="burger">☰</div>
+        </div>
+    </nav>
+
+    <section class="leaderboard-hero">
+    <div class="video-background">
+        <video autoplay muted loop playsinline id="celebrationVideo">
+            <source src="Whisk_utnjjdzlzgmyuzm20cnlztytgjylrtl0kjm30ym.mp4" type="video/mp4">
+        </video>
+        <div class="video-overlay"></div>
+    </div>
+
+    <div class="container" data-aos="fade-up">
+        <h1 class="page-title glow-text">TOP SURVIVORS</h1>
+        
+        <div class="leaderboard-wrapper glass-panel">
+            <table id="leaderboardTable">
+                <thead>
+                    <tr>
+                        <th>RANK</th>
+                        <th>CODENAME</th>
+                        <th>SCORE</th>
+                    </tr>
+                </thead>
+                <tbody id="leaderboardBody">
+                    </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+    <footer class="main-footer">
+    <div class="footer-container">
+        <div class="footer-section">
+            <a href="index.html" class="logo">THE<span>VOID</span></a>
+            <p>The ultimate survival proving ground. Established 2026. No respawns. No mercy.</p>
+        </div>
+        <div class="footer-section">
+            <h4>QUICK LINKS</h4>
+            <ul>
+                <li><a href="games.html">All Trials</a></li>
+                <li><a href="leaderboard.html">Top Survivors</a></li>
+                <li><a href="register.html">Join Protocol</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h4>SYSTEM STATUS</h4>
+            <div class="status-box">
+                <span class="pulse-dot"></span>
+                <p>SERVERS: <span class="status-online">OPERATIONAL</span></p>
+            </div>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-discord"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-twitch"></i></a>
+            </div>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 VOID INDUSTRIES. ALL RIGHTS RESERVED. [ENCRYPTED CONNECTION]</p>
+    </div>
+</footer>
+</body>
+</html>
